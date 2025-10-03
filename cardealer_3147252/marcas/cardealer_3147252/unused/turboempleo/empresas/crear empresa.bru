@@ -1,0 +1,19 @@
+meta {
+  name: crear empresa
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3010/empresas
+  body: text
+  auth: inherit
+}
+
+body:text {
+  raw
+}
+
+settings {
+  encodeUrl: true
+}

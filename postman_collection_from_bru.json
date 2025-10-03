@@ -1,0 +1,1949 @@
+{
+  "info": {
+    "name": "cardealer_3147252",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "cardealer_3147252",
+      "item": [
+        {
+          "name": "actualizar aspirantes por id",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/aspirantes/10",
+              "host": [
+                "http://localhost:3010/aspirantes/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "actualizar carros po id",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars/10",
+              "host": [
+                "http://localhost:3010/cars/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "actualizar empresa",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/empresas/10",
+              "host": [
+                "http://localhost:3010/empresas/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "aspirante",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://",
+              "host": [
+                "http://"
+              ]
+            }
+          }
+        },
+        {
+          "name": "cars",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://",
+              "host": [
+                "http://"
+              ]
+            }
+          }
+        },
+        {
+          "name": "cardealer_3147252",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "",
+              "host": []
+            }
+          }
+        },
+        {
+          "name": "consiltar aspirante por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/aspirantes/10",
+              "host": [
+                "http://localhost:3010/aspirantes/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar carro por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars/10",
+              "host": [
+                "http://localhost:3010/cars/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar empresa por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/empresas/50",
+              "host": [
+                "http://localhost:3010/empresas/50"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar marca por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/marcas/1",
+              "host": [
+                "http://localhost:3010/marcas/1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar todas las empresa",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/empresas",
+              "host": [
+                "http://localhost:3010/empresas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar todas las marcas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/marcas",
+              "host": [
+                "http://localhost:3010/marcas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar todos los aspirantes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/aspirantes",
+              "host": [
+                "http://localhost:3010/aspirantes"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar todos los carros",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars",
+              "host": [
+                "http://localhost:3010/cars"
+              ]
+            }
+          }
+        },
+        {
+          "name": "crear aspirantes",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/aspirantes?\"nombre\"=\"Bruno\",&\"apellido\"=\"Perez\",&\"correo\"=\"bruno.perez@example.com\",&\"telefono\"=\"3001112222\",&\"estado\"=\"Activo\",&\"curriculum\"=\"cv.pdf\",&\"isActive\"=true,&\"usuarioId\"=1",
+              "host": [
+                "http://localhost:3010/aspirantes?\"nombre\"=\"Bruno\",&\"apellido\"=\"Perez\",&\"correo\"=\"bruno.perez@example.com\",&\"telefono\"=\"3001112222\",&\"estado\"=\"Activo\",&\"curriculum\"=\"cv.pdf\",&\"isActive\"=true,&\"usuarioId\"=1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "crear carro",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars",
+              "host": [
+                "http://localhost:3010/cars"
+              ]
+            }
+          }
+        },
+        {
+          "name": "crear empresa",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/empresas",
+              "host": [
+                "http://localhost:3010/empresas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "eliminar aspirantes por id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/aspirantes/80",
+              "host": [
+                "http://localhost:3010/aspirantes/80"
+              ]
+            }
+          }
+        },
+        {
+          "name": "eliminar carros por id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars/10",
+              "host": [
+                "http://localhost:3010/cars/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "eliminar empresa por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/empresas/20",
+              "host": [
+                "http://localhost:3010/empresas/20"
+              ]
+            }
+          }
+        },
+        {
+          "name": "empresas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://",
+              "host": [
+                "http://"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Hola",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3000",
+              "host": [
+                "http://localhost:3000"
+              ]
+            }
+          }
+        },
+        {
+          "name": "prueba delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010",
+              "host": [
+                "http://localhost:3010"
+              ]
+            }
+          }
+        },
+        {
+          "name": "prueba patch",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010",
+              "host": [
+                "http://localhost:3010"
+              ]
+            }
+          }
+        },
+        {
+          "name": "prueba post",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010",
+              "host": [
+                "http://localhost:3010"
+              ]
+            }
+          }
+        },
+        {
+          "name": "pruebas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://",
+              "host": [
+                "http://"
+              ]
+            }
+          }
+        },
+        {
+          "name": "registrar carro validacion",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "text"
+            },
+            "url": {
+              "raw": "http://localhost:3010/cars",
+              "host": [
+                "http://localhost:3010/cars"
+              ]
+            }
+          }
+        },
+        {
+          "name": "turboempleo",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://",
+              "host": [
+                "http://"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "cars",
+      "item": [
+        {
+          "name": "actualizar carros po id",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars/10",
+              "host": [
+                "http://localhost:3010/cars/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar carro por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars/10",
+              "host": [
+                "http://localhost:3010/cars/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar todos los carros",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars",
+              "host": [
+                "http://localhost:3010/cars"
+              ]
+            }
+          }
+        },
+        {
+          "name": "crear carro",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{"
+            },
+            "url": {
+              "raw": "http://localhost:3010/cars",
+              "host": [
+                "http://localhost:3010/cars"
+              ]
+            }
+          }
+        },
+        {
+          "name": "eliminar carros por id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/cars/10",
+              "host": [
+                "http://localhost:3010/cars/10"
+              ]
+            }
+          }
+        },
+        {
+          "name": "cars",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "",
+              "host": []
+            }
+          }
+        },
+        {
+          "name": "registrar carro validacion",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "json"
+            },
+            "url": {
+              "raw": "http://localhost:3010/cars",
+              "host": [
+                "http://localhost:3010/cars"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "marcas",
+      "item": [
+        {
+          "name": "consultar marca por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/marcas/1",
+              "host": [
+                "http://localhost:3010/marcas/1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "consultar todas las marcas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010/marcas",
+              "host": [
+                "http://localhost:3010/marcas"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "pruebas",
+      "item": [
+        {
+          "name": "pruebas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "",
+              "host": []
+            }
+          }
+        },
+        {
+          "name": "Hola",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3000",
+              "host": [
+                "http://localhost:3000"
+              ]
+            }
+          }
+        },
+        {
+          "name": "prueba delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010",
+              "host": [
+                "http://localhost:3010"
+              ]
+            }
+          }
+        },
+        {
+          "name": "prueba patch",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010",
+              "host": [
+                "http://localhost:3010"
+              ]
+            }
+          }
+        },
+        {
+          "name": "prueba post",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "http://localhost:3010",
+              "host": [
+                "http://localhost:3010"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "turboempleo",
+      "item": [
+        {
+          "name": "aspirante",
+          "item": [
+            {
+              "name": "actualizar aspirantes por id",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consiltar aspirante por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todos los aspirantes",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes",
+                  "host": [
+                    "http://localhost:3010/aspirantes"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear aspirantes",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{"
+                },
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes",
+                  "host": [
+                    "http://localhost:3010/aspirantes"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar aspirantes por id",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/80",
+                  "host": [
+                    "http://localhost:3010/aspirantes/80"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "aspirante",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "",
+                  "host": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "cardealer_3147252",
+          "item": [
+            {
+              "name": "actualizar aspirantes por id_1",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "actualizar aspirantes por id",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "actualizar carros po id_1",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "actualizar carros po id",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "actualizar empresa_1",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/10",
+                  "host": [
+                    "http://localhost:3010/empresas/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "actualizar empresa",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/10",
+                  "host": [
+                    "http://localhost:3010/empresas/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "aspirante_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "aspirante",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "cardealer_3147252",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "cars_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "cars",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "cardealer_3147252",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "",
+                  "host": []
+                }
+              }
+            },
+            {
+              "name": "consiltar aspirante por id_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consiltar aspirante por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar carro por id_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar carro por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar empresa por id_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/50",
+                  "host": [
+                    "http://localhost:3010/empresas/50"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar empresa por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/50",
+                  "host": [
+                    "http://localhost:3010/empresas/50"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar marca por id_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/marcas/1",
+                  "host": [
+                    "http://localhost:3010/marcas/1"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar marca por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/marcas/1",
+                  "host": [
+                    "http://localhost:3010/marcas/1"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todas las empresa_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas",
+                  "host": [
+                    "http://localhost:3010/empresas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todas las empresa",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas",
+                  "host": [
+                    "http://localhost:3010/empresas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todas las marcas_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/marcas",
+                  "host": [
+                    "http://localhost:3010/marcas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todas las marcas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/marcas",
+                  "host": [
+                    "http://localhost:3010/marcas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todos los aspirantes_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes",
+                  "host": [
+                    "http://localhost:3010/aspirantes"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todos los aspirantes",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes",
+                  "host": [
+                    "http://localhost:3010/aspirantes"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todos los carros_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todos los carros",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear aspirantes_1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "text"
+                },
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes",
+                  "host": [
+                    "http://localhost:3010/aspirantes"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear aspirantes",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes?\"nombre\"=\"Bruno\",&\"apellido\"=\"Perez\",&\"correo\"=\"bruno.perez@example.com\",&\"telefono\"=\"3001112222\",&\"estado\"=\"Activo\",&\"curriculum\"=\"cv.pdf\",&\"isActive\"=true,&\"usuarioId\"=1",
+                  "host": [
+                    "http://localhost:3010/aspirantes?\"nombre\"=\"Bruno\",&\"apellido\"=\"Perez\",&\"correo\"=\"bruno.perez@example.com\",&\"telefono\"=\"3001112222\",&\"estado\"=\"Activo\",&\"curriculum\"=\"cv.pdf\",&\"isActive\"=true,&\"usuarioId\"=1"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear carro_1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear carro",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "json"
+                },
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear empresa_1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas",
+                  "host": [
+                    "http://localhost:3010/empresas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear empresa",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas",
+                  "host": [
+                    "http://localhost:3010/empresas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar aspirantes por id_1",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/80",
+                  "host": [
+                    "http://localhost:3010/aspirantes/80"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar aspirantes por id",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/80",
+                  "host": [
+                    "http://localhost:3010/aspirantes/80"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar carros por id_1",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar carros por id",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar empresa por id_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/20",
+                  "host": [
+                    "http://localhost:3010/empresas/20"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar empresa por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/20",
+                  "host": [
+                    "http://localhost:3010/empresas/20"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "empresas_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "empresas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "Hola_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3000",
+                  "host": [
+                    "http://localhost:3000"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "Hola",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3000",
+                  "host": [
+                    "http://localhost:3000"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba delete_1",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba delete",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba patch_1",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba patch",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba post_1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba post",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "pruebas_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "pruebas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "registrar carro validacion_1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "text"
+                },
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "registrar carro validacion",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "text"
+                },
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "turboempleo_1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "turboempleo",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://",
+                  "host": [
+                    "http://"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "empresas",
+          "item": [
+            {
+              "name": "actualizar empresa",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/10",
+                  "host": [
+                    "http://localhost:3010/empresas/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar empresa por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/50",
+                  "host": [
+                    "http://localhost:3010/empresas/50"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todas las empresa",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas",
+                  "host": [
+                    "http://localhost:3010/empresas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "crear empresa",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas",
+                  "host": [
+                    "http://localhost:3010/empresas"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar empresa por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/empresas/20",
+                  "host": [
+                    "http://localhost:3010/empresas/20"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "empresas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "",
+                  "host": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "turboempleo",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {},
+            "url": {
+              "raw": "",
+              "host": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "unused",
+      "item": [
+        {
+          "name": "cardealer_3147252",
+          "item": [
+            {
+              "name": "actualizar aspirantes por id",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/aspirantes/10",
+                  "host": [
+                    "http://localhost:3010/aspirantes/10"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "cars",
+          "item": [
+            {
+              "name": "actualizar carros po id",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "raw"
+                },
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar carro por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todos los carros",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars",
+                  "host": [
+                    "http://localhost:3010/cars"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "eliminar carros por id",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/cars/10",
+                  "host": [
+                    "http://localhost:3010/cars/10"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "marcas",
+          "item": [
+            {
+              "name": "consultar marca por id",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/marcas/1",
+                  "host": [
+                    "http://localhost:3010/marcas/1"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "consultar todas las marcas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010/marcas",
+                  "host": [
+                    "http://localhost:3010/marcas"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "pruebas",
+          "item": [
+            {
+              "name": "Hola",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3000",
+                  "host": [
+                    "http://localhost:3000"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "prueba delete",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {},
+                "url": {
+                  "raw": "http://localhost:3010",
+                  "host": [
+                    "http://localhost:3010"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "turboempleo",
+          "item": [
+            {
+              "name": "aspirante",
+              "item": [
+                {
+                  "name": "actualizar aspirantes por id",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "raw"
+                    },
+                    "url": {
+                      "raw": "http://localhost:3010/aspirantes/10",
+                      "host": [
+                        "http://localhost:3010/aspirantes/10"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "consiltar aspirante por id",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/aspirantes/10",
+                      "host": [
+                        "http://localhost:3010/aspirantes/10"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "consultar todos los aspirantes",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/aspirantes",
+                      "host": [
+                        "http://localhost:3010/aspirantes"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "eliminar aspirantes por id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/aspirantes/80",
+                      "host": [
+                        "http://localhost:3010/aspirantes/80"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "cardealer_3147252",
+              "item": [
+                {
+                  "name": "actualizar aspirantes por id_1",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/aspirantes/10",
+                      "host": [
+                        "http://localhost:3010/aspirantes/10"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "actualizar aspirantes por id",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "raw"
+                    },
+                    "url": {
+                      "raw": "http://localhost:3010/aspirantes/10",
+                      "host": [
+                        "http://localhost:3010/aspirantes/10"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "empresas",
+              "item": [
+                {
+                  "name": "actualizar empresa",
+                  "request": {
+                    "method": "PATCH",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/empresas/10",
+                      "host": [
+                        "http://localhost:3010/empresas/10"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "consultar empresa por id",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/empresas/50",
+                      "host": [
+                        "http://localhost:3010/empresas/50"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "consultar todas las empresa",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/empresas",
+                      "host": [
+                        "http://localhost:3010/empresas"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "crear empresa",
+                  "request": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "raw"
+                    },
+                    "url": {
+                      "raw": "http://localhost:3010/empresas",
+                      "host": [
+                        "http://localhost:3010/empresas"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "name": "eliminar empresa por id",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {},
+                    "url": {
+                      "raw": "http://localhost:3010/empresas/20",
+                      "host": [
+                        "http://localhost:3010/empresas/20"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

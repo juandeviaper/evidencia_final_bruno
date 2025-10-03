@@ -1,0 +1,15 @@
+meta {
+  name: consultar todas las marcas
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3010/marcas
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

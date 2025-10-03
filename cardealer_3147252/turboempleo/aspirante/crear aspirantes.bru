@@ -1,0 +1,54 @@
+meta {
+  name: crear aspirantes
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3010/aspirantes
+  body: raw
+  headers: {
+    Content-Type: application/json
+  }
+  raw: {
+    "nombre": "Ana",
+    "apellido": "López",
+    "correo": "ana.lopez+bru@example.com",
+    "telefono": "555-0101",
+    "estado": "nuevo",
+    "curriculum": "https://example.com/cv/ana-lopez.pdf",
+    "isActive": true,
+    "usuarioId": 1
+  }
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+meta {
+  name: crear aspirantes
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3010/aspirantes
+  headers: Content-Type: application/json
+  body: {
+    "nombre": "Bruno",
+    "apellido": "Perez",
+    "correo": "bruno.perez@example.com",
+    "telefono": "3001112222",
+    "estado": "Activo",
+    "curriculum": "cv.pdf",
+    "isActive": true,
+    "usuarioId": 1
+  }
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

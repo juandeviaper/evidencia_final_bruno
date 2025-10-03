@@ -1,0 +1,15 @@
+meta {
+  name: eliminar carros por id_1
+  type: http
+  seq: 37
+}
+
+delete {
+  url: http://localhost:3010/cars/10
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

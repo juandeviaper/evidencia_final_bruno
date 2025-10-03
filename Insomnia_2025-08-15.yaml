@@ -1,0 +1,92 @@
+type: collection.insomnia.rest/5.0
+name: Aspirante
+meta:
+  id: wrk_15cc7b57f7b047cfbcb5930bf34ba5a7
+  created: 1755270887957
+  modified: 1755274147662
+  description: ""
+collection:
+  - name: Aspirantes
+    meta:
+      id: fld_70835776e1324ed1818876b39d717d81
+      created: 1755271155435
+      modified: 1755271188621
+      sortKey: -1755271155435
+      description: ""
+    children:
+      - url: http://localhost:3010/aspirantes
+        name: obtener todos los aspirantes
+        meta:
+          id: req_470dc2a2f01540fa80c69ae09663b4d6
+          created: 1755270928657
+          modified: 1755273002087
+          isPrivate: false
+          description: ""
+          sortKey: -1755272994138
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3010/aspirantes/2
+        name: obtener carro por id
+        meta:
+          id: req_a338c7e02df44b6db8258cc35498d9bd
+          created: 1755272994038
+          modified: 1755273021382
+          isPrivate: false
+          description: ""
+          sortKey: -1755272994038
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3010/aspirantes/2
+        name: eliminar por id
+        meta:
+          id: req_a2f6a97d13044e89b4a7e0124e745869
+          created: 1755273223152
+          modified: 1755274002218
+          isPrivate: false
+          description: ""
+          sortKey: -1755273223152
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_21499a23eb77c633e4c3ad1727a9f948acd9e877
+    created: 1755270888012
+    modified: 1755270888012
+environments:
+  name: Base Environment
+  meta:
+    id: env_21499a23eb77c633e4c3ad1727a9f948acd9e877
+    created: 1755270887970
+    modified: 1755270887970
+    isPrivate: false

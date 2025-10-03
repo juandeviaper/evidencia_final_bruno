@@ -1,0 +1,22 @@
+meta {
+  name: crear carro 
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3010/cars
+  headers: Content-Type: application/json
+  body: {
+    "modelo": "TESLA XL",
+    "fecha_fabricacion": "2020-05-01T00:00:00.000Z",
+    "disponible": true,
+    "precio": 1546.89,
+    "marcaId": 1
+  }
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

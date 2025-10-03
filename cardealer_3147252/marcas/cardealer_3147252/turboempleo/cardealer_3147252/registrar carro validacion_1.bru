@@ -1,0 +1,19 @@
+meta {
+  name: registrar carro validacion_1
+  type: http
+  seq: 53
+}
+
+post {
+  url: http://localhost:3010/cars
+  body: text
+  auth: inherit
+}
+
+body:text {
+  text
+}
+
+settings {
+  encodeUrl: true
+}

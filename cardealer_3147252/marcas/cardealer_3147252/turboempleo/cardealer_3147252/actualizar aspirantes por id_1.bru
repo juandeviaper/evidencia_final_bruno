@@ -1,0 +1,15 @@
+meta {
+  name: actualizar aspirantes por id_1
+  type: http
+  seq: 1
+}
+
+patch {
+  url: http://localhost:3010/aspirantes/10
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,38 @@
+meta {
+  name: actualizar aspirantes por id
+  type: http
+  seq: 4
+}
+
+patch {
+  url: http://localhost:3010/aspirantes/1
+  body: raw
+  headers: {
+    Content-Type: application/json
+  }
+  raw: {
+    "estado": "en proceso",
+    "telefono": "555-9999"
+  }
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+meta {
+  name: actualizar aspirantes por id
+  type: http
+  seq: 3
+}
+
+patch {
+  url: http://localhost:3010/aspirantes/10
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

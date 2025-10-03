@@ -1,0 +1,21 @@
+meta {
+  name: registrar carro validacion
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3010/cars
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "modelo" : "TESLA XL",
+    "fecha_fabricacion" : "2024-01-01",
+    "disponible" : true,
+    "precio" : 1546.89,
+    "marcaId" : 1
+  } 
+}

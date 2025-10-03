@@ -1,0 +1,19 @@
+meta {
+  name: crear aspirantes
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3010/aspirantes
+  body: json
+  auth: inherit
+}
+
+body:text {
+  {
+}
+
+settings {
+  encodeUrl: true
+}

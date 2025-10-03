@@ -1,0 +1,19 @@
+meta {
+  name: actualizar carros po id
+  type: http
+  seq: 1
+}
+
+patch {
+  url: http://localhost:3010/cars/10
+  body: text
+  auth: inherit
+}
+
+body:text {
+  raw
+}
+
+settings {
+  encodeUrl: true
+}
